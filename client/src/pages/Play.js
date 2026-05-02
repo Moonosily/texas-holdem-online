@@ -227,6 +227,7 @@ const Play = () => {
               <Button small secondary onClick={leaveTable}>
                 Leave
               </Button>
+             
             </PositionedUISlot>
           </>
         )}

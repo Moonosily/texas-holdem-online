@@ -8,6 +8,10 @@ const configureRoutes = (app) => {
   app.use('/api/users', require('./api/users'));
   app.use('/api/chips', require('./api/chips'));
 
+  const ledgerRouter = require('./api/ledger');
+  //ledger endpoint
+  app.use('/api/ledger', ledgerRouter);
+
   // Health check endpoint
   app.get('/health', (req, res) => {
     res.status(200).json({
